@@ -1,0 +1,8 @@
+# Base Transfermarkt (211 Mo, téléchargée automatiquement par le notebook) et sorties intermédiaires
+data/
+*.csv
+!Database - Odds - Europe Champions League - LS.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
