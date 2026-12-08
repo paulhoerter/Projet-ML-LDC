@@ -4,3 +4,7 @@ pandas
 pyarrow
 scipy
 jupyter
+scikit-learn
+matplotlib
+torch
+shap
