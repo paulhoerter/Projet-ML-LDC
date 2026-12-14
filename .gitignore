@@ -1,8 +1,14 @@
-# Base Transfermarkt (211 Mo, téléchargée automatiquement par le notebook) et sorties intermédiaires
-data/
+# Base Transfermarkt (211 Mo, au-delà de la limite de 100 Mo de GitHub) : le notebook la télécharge automatiquement
+data/raw/transfermarkt-datasets.duckdb
+
+# Sorties intermédiaires : seuls les fichiers CSV de données listés ci-dessous sont suivis
 *.csv
 !Database - Odds - Europe Champions League - LS.csv
+!data/raw/football-data/*.csv
+!data/raw/understat-kaggle/*.csv
 
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+.claude/
+.DS_Store
